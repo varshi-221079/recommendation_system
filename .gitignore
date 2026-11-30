@@ -1,0 +1,5 @@
+venv/
+.venv/
+similarity.pkl
+__pycache__/
+*.pyc
